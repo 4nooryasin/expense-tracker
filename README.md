@@ -41,35 +41,6 @@ expense-tracker/
 
 ---
 
-## 🚀 Getting Started
-
-No server setup or build process is required. You can run the application locally in seconds:
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/4nooryasin/expense-tracker.git
-   ```
-
-2. **Navigate into the project directory:**
-   ```bash
-   cd expense-tracker
-   ```
-
-3. **Open `index.html` in your browser:**
-   Double-click `index.html` or open it using any modern web browser.
-
----
-
-## 🌐 Live Demo & Deployment
-
-You can host this project for free using **GitHub Pages**:
-
-1. Go to your GitHub repository settings.
-2. Select **Pages** under the "Code and automation" section.
-3. Choose the `master` branch as the source and click **Save**.
-4. Your site will be live at `https://4nooryasin.github.io/expense-tracker/`.
-
----
 
 ## 📄 License
 
